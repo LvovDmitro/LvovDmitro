@@ -79,7 +79,8 @@ I used features from LLaVA’s logit lens to predict scanpaths during visual sea
 <h2>Experience</h2>
 <ul>
 <li><strong>Researcher at Innopolis University’s AI in Medicine Lab.</strong> I design chest X-ray experiments and discuss the results with radiologists. I mentor students on clinical ML projects and review their code and manuscripts.</li>
-<li><strong>Part-time engineer at ITMO University’s Mind Lab.</strong> I build tools that help question-answering models read technical documents, including their figures and diagrams.</li>
+<li><strong>Research Specialist at Sirius (Oct 2026–present).</strong> I extract decision rules from clinical guidelines and test them on cases. I evaluate admission prediction on open emergency department data.</li>
+<li><strong>Part-time engineer at ITMO University’s Mind Lab (Dec 2024–Dec 2026).</strong> I built tools that help question-answering models read technical documents, including their figures and diagrams.</li>
 <li><strong>Engineering project.</strong> I added question and action routing and refactored the LangGraph orchestration in the <a href="https://github.com/ITMO-Agentic-AI/ai-dungeon-master">AI Dungeon Master prototype</a>.</li>
 </ul>
 <p>I’d like to hear from researchers working on longitudinal imaging or ways to test what a clinical model learns from an image.</p>
